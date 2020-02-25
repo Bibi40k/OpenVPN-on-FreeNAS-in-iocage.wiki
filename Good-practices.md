@@ -1,0 +1,1 @@
+> Your local LAN uses the **extremely common subnet** address 192.168.0.x or 192.168.1.x. Be aware that this might create **routing conflicts** if you connect to the VPN server from public locations such as internet cafes that use the same subnet.
