@@ -156,3 +156,18 @@ wallclock:off
 writebps:off
 writeiops:off
 ```
+
+**We can filter results with grep command**
+```
+iocage get all TEST | grep tun
+allow_tun:0
+```
+
+
+**iocage set** - Sets the specified property.
+```
+iocage set allow_tun=1 TEST
+allow_tun: 0 -> 1
+iocage get all TEST | grep tun
+allow_tun:1
+```
