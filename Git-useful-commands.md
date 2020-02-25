@@ -10,7 +10,7 @@ remote: Total 204 (delta 68), reused 89 (delta 40), pack-reused 82
 Receiving objects: 100% (204/204), 58.92 KiB | 635.00 KiB/s, done.
 Resolving deltas: 100% (104/104), done.
 ```
-**<a href="http://example.com/" target="_blank">example</a>[git-branch](https://git-scm.com/docs/git-branch)** - List, create, or delete branches. \
+**[git-branch](https://git-scm.com/docs/git-branch){:target="_blank"}** - List, create, or delete branches. \
 We use this to list all branches named after FreeNAS versions (11.2, 11.3, etc.)
 ```
 git branch -a
