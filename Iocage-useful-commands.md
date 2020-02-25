@@ -168,6 +168,4 @@ allow_tun:0
 ```
 iocage set allow_tun=1 TEST
 allow_tun: 0 -> 1
-iocage get all TEST | grep tun
-allow_tun:1
 ```
